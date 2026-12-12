@@ -1,6 +1,6 @@
 {
     "name": "@ostro/cache",
-    "version": "2.0.0-alpha.4",
+    "version": "2.0.0",
     "description": "Caching module for OstroJS",
     "main": "cacheManager.js",
     "types": ".typed/cacheManager.d.ts",
@@ -22,7 +22,7 @@
         "lint:check": "tsc --noEmit"
     },
     "dependencies": {
-        "@ostro/support": "^2.0.0-alpha.4",
+        "@ostro/support": "^2.0.0",
         "bluebird": "^3.7.2",
         "fs-extra": "^11.4.1"
     },
@@ -44,8 +44,8 @@
     },
     "homepage": "https://github.com/ostrojs/cache#readme",
     "devDependencies": {
-        "@ostro/builder": "^2.0.0-alpha.5",
-        "@ostro/console": "^2.0.0-alpha.5",
+        "@ostro/builder": "^2.0.0",
+        "@ostro/console": "^2.0.0",
         "@types/jest": "^30.0.0",
         "@types/node": "^22.0.0",
         "jest": "^30.5.2",
